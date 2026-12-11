@@ -1,11 +1,7 @@
-# 데이터는 올리지 않는다 (코드만)
-받은파일/
-출력/
-물류관리.xlsx
-*.xlsx
-*.csv
-
 # 파이썬 · 로컬 설정
 __pycache__/
 *.pyc
 .claude/settings.local.json
+
+# 엑셀이 열려 있을 때 생기는 잠금 파일
+~$*

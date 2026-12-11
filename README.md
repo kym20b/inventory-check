@@ -9,7 +9,7 @@
 | `app.py` | Streamlit 화면 |
 | `.claude/skills/재고점검/SKILL.md` | Claude Code 스킬 `/재고점검 <기준일>` |
 
-## 필요한 데이터 (저장소에는 없음)
+## 데이터 (저장소에 포함)
 
 ```
 물류관리.xlsx                      # 품목 · 작업메모 시트
